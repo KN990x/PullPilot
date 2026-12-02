@@ -2,6 +2,11 @@
   <img src="./web/public/assets/logo.png" alt="pullpilot" width="200"/>
 </p>
 
+> [!IMPORTANT]
+> **Archived on 2026-12-02.** PullPilot is no longer maintained: no new releases, fixes or support. The code, the releases and the image `ghcr.io/kn990x/pullpilot` (last version 2.2.7) stay available. Project page: [kn990x.dev/en/projects/pullpilot](https://kn990x.dev/en/projects/pullpilot/) · Docs: [English](docs/en.md)
+>
+> **Archivado el 2026-12-02.** PullPilot ya no se mantiene: sin releases, arreglos ni soporte. El código, las releases y la imagen `ghcr.io/kn990x/pullpilot` (última versión 2.2.7) siguen disponibles. Ficha: [kn990x.dev/es/projects/pullpilot](https://kn990x.dev/es/projects/pullpilot/) · Documentación: [español](docs/es.md)
+
 <div align="center">
 
 <h3>
